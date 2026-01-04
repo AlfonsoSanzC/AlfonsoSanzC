@@ -32,6 +32,6 @@
 ---
 
 ### 📊 Stats
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=AlfonsoSanzC&show_icons=true&theme=dark" />
+<p align="center">
+  <img width="400" src="https://github-readme-stats.vercel.app/api?username=AlfonsoSanzC&show_icons=true&theme=dark" />
 </p>
