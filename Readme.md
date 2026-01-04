@@ -33,5 +33,8 @@
 
 ### 📊 Stats
 <p align="center">
-  <img width="400" src="https://github-readme-stats.vercel.app/api?username=AlfonsoSanzC&show_icons=true&theme=dark" />
+  <!-- Número de estrellas -->
+  <img src="https://img.shields.io/github/stars/AlfonsoSanzC?style=for-the-badge&logo=github" alt="Estrellas" />
+  <!-- Seguidores -->
+  <img src="https://img.shields.io/github/followers/AlfonsoSanzC?style=for-the-badge&logo=github" alt="Followers" />
 </p>
